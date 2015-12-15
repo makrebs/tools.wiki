@@ -1,4 +1,4 @@
 ## Groups
-'''
+```
 groups $USER
-'''
+```
