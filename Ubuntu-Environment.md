@@ -1,6 +1,6 @@
 # Tools
-```sudo apt-get install indicator-multiload terminator
-
+<pre><code>sudo apt-get install indicator-multiload terminator
+</code></pre>
 # Modify Bash
 Copy the file by CLI
 ```curl https://raw.githubusercontent.com/git/git/master/contrib/completion/git-prompt.sh -o ~/.git-prompt.sh
